@@ -1,0 +1,5 @@
+{
+  "name": "Mass Email Sender",
+  "description": "An application to upload an Excel file of email addresses and send a mass email to them using a SendGrid API placeholder.",
+  "requestFramePermissions": []
+}
